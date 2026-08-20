@@ -1,0 +1,6 @@
+{
+  "name": "Policy of Truth | Defying Gravity Manifesto",
+  "description": "Interactive manifesto and sensory operating system for the Policy of Truth, Depth and Dimensionality in Data Perception, and the PDQ Protocol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
